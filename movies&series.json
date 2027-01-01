@@ -1,7 +1,12 @@
- {
-  "vegamovies": "https://vegamovies27.co.in/",
-  "topMovies": "https://moviesleech.help",
-  "banglaplex": "https://banglaplex.lat",
-  "cinefreak": "https://cinefreak.ch",
-  "5movierulz": "https://www.5movierulz.hospital"
+{
+  "updated_at": "2026-12-31",
+  "sources": {
+    "banglaplex": {
+      "baseUrl": "https://banglaplex.lat",
+      "fallbackUrl": "https://banglaplex.one",
+      "category": "movies_series",
+      "languages": ["Hindi", "Bengali", "South Dubbed"],
+      "enabled": true
+    }
   }
+}
